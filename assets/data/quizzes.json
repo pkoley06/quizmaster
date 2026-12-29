@@ -1,0 +1,164 @@
+{
+  "quizzes": [
+    {
+      "id": "flutter",
+      "icon": "code",
+      "title": {"en": "Flutter & Dart", "hi": "फ्लटर और डार्ट", "bn": "ফ্লাটার ও ডার্ট"},
+      "subtitle": {"en": "Widgets, State & Async", "hi": "विजेट, स्टेट और एसिंक", "bn": "উইজেট, স্টেট ও অ্যাসিঙ্ক"},
+      "durationSeconds": 60,
+      "passPercent": 40,
+      "questions": [
+        {
+          "id": "f1",
+          "text": {"en": "Which widget is used for an immutable part of the user interface in Flutter?", "hi": "फ्लटर में यूज़र इंटरफ़ेस के अपरिवर्तनीय हिस्से के लिए कौन सा विजेट उपयोग होता है?", "bn": "ফ্লাটারে ইউজার ইন্টারফেসের অপরিবর্তনীয় অংশের জন্য কোন উইজেট ব্যবহার করা হয়?"},
+          "options": ["StatefulWidget", "StatelessWidget", "InheritedWidget", "DynamicWidget"],
+          "correctIndex": 1,
+          "explanation": {"en": "StatelessWidget describes part of the UI which depends only on the configuration information in the object itself and cannot change over time.", "hi": "StatelessWidget UI के उस हिस्से का वर्णन करता है जो केवल ऑब्जेक्ट की अपनी कॉन्फ़िगरेशन पर निर्भर करता है और समय के साथ बदल नहीं सकता।", "bn": "StatelessWidget UI-এর এমন অংশ বর্ণনা করে যা শুধু অবজেক্টের নিজস্ব কনফিগারেশনের উপর নির্ভর করে এবং সময়ের সাথে বদলায় না।"}
+        },
+        {
+          "id": "f2",
+          "text": {"en": "What method is called to trigger a rebuild of a StatefulWidget after updating state?", "hi": "स्टेट अपडेट करने के बाद StatefulWidget को दोबारा बनाने के लिए कौन सी मेथड कॉल की जाती है?", "bn": "স্টেট আপডেট করার পর StatefulWidget পুনরায় তৈরি করতে কোন মেথড কল করা হয়?"},
+          "options": ["rebuild()", "updateState()", "setState()", "refresh()"],
+          "correctIndex": 2,
+          "explanation": {"en": "setState() notifies the framework that the internal state has changed, which schedules a rebuild.", "hi": "setState() फ्रेमवर्क को सूचित करता है कि आंतरिक स्टेट बदल गई है, जिससे रीबिल्ड शेड्यूल होता है।", "bn": "setState() ফ্রেমওয়ার্ককে জানায় যে অভ্যন্তরীণ স্টেট বদলেছে, ফলে রিবিল্ড নির্ধারিত হয়।"}
+        },
+        {
+          "id": "f3",
+          "text": {"en": "Which keyword is used to handle asynchronous results in Dart?", "hi": "डार्ट में एसिंक्रोनस परिणाम संभालने के लिए कौन सा कीवर्ड उपयोग होता है?", "bn": "ডার্টে অ্যাসিঙ্ক্রোনাস ফলাফল সামলাতে কোন কিওয়ার্ড ব্যবহার হয়?"},
+          "options": ["wait", "await", "pause", "defer"],
+          "correctIndex": 1,
+          "explanation": {"en": "`await` suspends execution inside an `async` function until the Future completes.", "hi": "`await` किसी `async` फ़ंक्शन में तब तक निष्पादन रोकता है जब तक Future पूरा न हो जाए।", "bn": "`await` একটি `async` ফাংশনের ভেতরে Future সম্পন্ন না হওয়া পর্যন্ত কাজ থামিয়ে রাখে।"}
+        },
+        {
+          "id": "f4",
+          "text": {"en": "Which widget lets you arrange children vertically?", "hi": "कौन सा विजेट बच्चों को लंबवत व्यवस्थित करने देता है?", "bn": "কোন উইজেট চাইল্ডদের উল্লম্বভাবে সাজাতে দেয়?"},
+          "options": ["Row", "Stack", "Column", "Wrap"],
+          "correctIndex": 2,
+          "explanation": {"en": "Column lays out its children along the vertical axis; Row uses the horizontal axis.", "hi": "Column अपने बच्चों को ऊर्ध्वाधर अक्ष पर रखता है; Row क्षैतिज अक्ष का उपयोग करता है।", "bn": "Column তার চাইল্ডদের উল্লম্ব অক্ষে সাজায়; Row অনুভূমিক অক্ষ ব্যবহার করে।"}
+        },
+        {
+          "id": "f5",
+          "text": {"en": "What is the entry point of every Dart program?", "hi": "हर डार्ट प्रोग्राम का एंट्री पॉइंट क्या है?", "bn": "প্রতিটি ডার্ট প্রোগ্রামের এন্ট্রি পয়েন্ট কী?"},
+          "options": ["start()", "runApp()", "main()", "init()"],
+          "correctIndex": 2,
+          "explanation": {"en": "Execution begins at the top-level main() function. runApp() is then called from main() in Flutter.", "hi": "निष्पादन टॉप-लेवल main() फ़ंक्शन से शुरू होता है। फ्लटर में main() से runApp() कॉल किया जाता है।", "bn": "টপ-লেভেল main() ফাংশন থেকে এক্সিকিউশন শুরু হয়। ফ্লাটারে main() থেকে runApp() কল করা হয়।"}
+        }
+      ]
+    },
+    {
+      "id": "gk",
+      "icon": "public",
+      "title": {"en": "General Knowledge", "hi": "सामान्य ज्ञान", "bn": "সাধারণ জ্ঞান"},
+      "subtitle": {"en": "World, Tech & Trivia", "hi": "विश्व, तकनीक और रोचक तथ्य", "bn": "বিশ্ব, প্রযুক্তি ও কুইজ"},
+      "durationSeconds": 60,
+      "passPercent": 40,
+      "questions": [
+        {
+          "id": "g1",
+          "text": {"en": "What is the capital of India?", "hi": "भारत की राजधानी क्या है?", "bn": "ভারতের রাজধানী কী?"},
+          "options": [
+            {"en": "Mumbai", "hi": "मुंबई", "bn": "মুম্বাই"},
+            {"en": "New Delhi", "hi": "नई दिल्ली", "bn": "নয়াদিল্লি"},
+            {"en": "Kolkata", "hi": "कोलकाता", "bn": "কলকাতা"},
+            {"en": "Chennai", "hi": "चेन्नई", "bn": "চেন্নাই"}
+          ],
+          "correctIndex": 1,
+          "explanation": {"en": "New Delhi is the capital of India and the seat of its government.", "hi": "नई दिल्ली भारत की राजधानी और सरकार का मुख्यालय है।", "bn": "নয়াদিল্লি ভারতের রাজধানী এবং সরকারের কেন্দ্র।"}
+        },
+        {
+          "id": "g2",
+          "text": {"en": "Which planet is known as the Red Planet?", "hi": "किस ग्रह को लाल ग्रह कहा जाता है?", "bn": "কোন গ্রহকে লাল গ্রহ বলা হয়?"},
+          "options": [
+            {"en": "Venus", "hi": "शुक्र", "bn": "শুক্র"},
+            {"en": "Jupiter", "hi": "बृहस्पति", "bn": "বৃহস্পতি"},
+            {"en": "Mars", "hi": "मंगल", "bn": "মঙ্গল"},
+            {"en": "Saturn", "hi": "शनि", "bn": "শনি"}
+          ],
+          "correctIndex": 2,
+          "explanation": {"en": "Iron oxide on its surface gives Mars its reddish colour.", "hi": "मंगल की सतह पर आयरन ऑक्साइड उसे लाल रंग देता है।", "bn": "মঙ্গলের পৃষ্ঠে থাকা আয়রন অক্সাইড একে লালচে রঙ দেয়।"}
+        },
+        {
+          "id": "g3",
+          "text": {"en": "Who wrote the national anthem of India?", "hi": "भारत का राष्ट्रगान किसने लिखा?", "bn": "ভারতের জাতীয় সংগীত কে রচনা করেছেন?"},
+          "options": [
+            {"en": "Bankim Chandra Chatterjee", "hi": "बंकिम चंद्र चट्टोपाध्याय", "bn": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"},
+            {"en": "Rabindranath Tagore", "hi": "रवींद्रनाथ टैगोर", "bn": "রবীন্দ্রনাথ ঠাকুর"},
+            {"en": "Sarojini Naidu", "hi": "सरोजिनी नायडू", "bn": "সরোজিনী নাইডু"},
+            {"en": "Subramania Bharati", "hi": "सुब्रमण्यम भारती", "bn": "সুব্রহ্মণ্য ভারতী"}
+          ],
+          "correctIndex": 1,
+          "explanation": {"en": "\"Jana Gana Mana\" was composed by Rabindranath Tagore.", "hi": "\"जन गण मन\" की रचना रवींद्रनाथ टैगोर ने की थी।", "bn": "\"জন গণ মন\" রচনা করেছেন রবীন্দ্রনাথ ঠাকুর।"}
+        },
+        {
+          "id": "g4",
+          "text": {"en": "What does CPU stand for?", "hi": "CPU का पूर्ण रूप क्या है?", "bn": "CPU-এর পূর্ণরূপ কী?"},
+          "options": [
+            {"en": "Central Processing Unit", "hi": "सेंट्रल प्रोसेसिंग यूनिट", "bn": "সেন্ট্রাল প্রসেসিং ইউনিট"},
+            {"en": "Computer Personal Unit", "hi": "कंप्यूटर पर्सनल यूनिट", "bn": "কম্পিউটার পার্সোনাল ইউনিট"},
+            {"en": "Central Program Utility", "hi": "सेंट्रल प्रोग्राम यूटिलिटी", "bn": "সেন্ট্রাল প্রোগ্রাম ইউটিলিটি"},
+            {"en": "Core Processing Update", "hi": "कोर प्रोसेसिंग अपडेट", "bn": "কোর প্রসেসিং আপডেট"}
+          ],
+          "correctIndex": 0,
+          "explanation": {"en": "The CPU is the primary component that executes instructions in a computer.", "hi": "CPU कंप्यूटर का प्रमुख घटक है जो निर्देशों को निष्पादित करता है।", "bn": "CPU কম্পিউটারের প্রধান অংশ যা নির্দেশনা কার্যকর করে।"}
+        },
+        {
+          "id": "g5",
+          "text": {"en": "Which is the largest ocean on Earth?", "hi": "पृथ्वी का सबसे बड़ा महासागर कौन सा है?", "bn": "পৃথিবীর বৃহত্তম মহাসাগর কোনটি?"},
+          "options": [
+            {"en": "Atlantic Ocean", "hi": "अटलांटिक महासागर", "bn": "আটলান্টিক মহাসাগর"},
+            {"en": "Indian Ocean", "hi": "हिंद महासागर", "bn": "ভারত মহাসাগর"},
+            {"en": "Arctic Ocean", "hi": "आर्कटिक महासागर", "bn": "আর্কটিক মহাসাগর"},
+            {"en": "Pacific Ocean", "hi": "प्रशांत महासागर", "bn": "প্রশান্ত মহাসাগর"}
+          ],
+          "correctIndex": 3,
+          "explanation": {"en": "The Pacific Ocean covers about one third of the Earth's surface.", "hi": "प्रशांत महासागर पृथ्वी की सतह का लगभग एक तिहाई हिस्सा घेरता है।", "bn": "প্রশান্ত মহাসাগর পৃথিবীর পৃষ্ঠের প্রায় এক-তৃতীয়াংশ জুড়ে আছে।"}
+        }
+      ]
+    },
+    {
+      "id": "web",
+      "icon": "language",
+      "title": {"en": "Web Dev", "hi": "वेब डेव", "bn": "ওয়েব ডেভ"},
+      "subtitle": {"en": "HTML, CSS & JavaScript", "hi": "HTML, CSS और जावास्क्रिप्ट", "bn": "HTML, CSS ও জাভাস্ক্রিপ্ট"},
+      "durationSeconds": 60,
+      "passPercent": 40,
+      "questions": [
+        {
+          "id": "w1",
+          "text": {"en": "What does HTML stand for?", "hi": "HTML का पूर्ण रूप क्या है?", "bn": "HTML-এর পূর্ণরূপ কী?"},
+          "options": ["Hyper Trainer Marking Language", "HyperText Markup Language", "HyperText Marketing Language", "High Text Machine Language"],
+          "correctIndex": 1,
+          "explanation": {"en": "HTML is the standard markup language for creating web pages.", "hi": "HTML वेब पेज बनाने की मानक मार्कअप भाषा है।", "bn": "HTML হলো ওয়েব পেজ তৈরির স্ট্যান্ডার্ড মার্কআপ ভাষা।"}
+        },
+        {
+          "id": "w2",
+          "text": {"en": "Which CSS property changes the text colour?", "hi": "कौन सी CSS प्रॉपर्टी टेक्स्ट का रंग बदलती है?", "bn": "কোন CSS প্রপার্টি টেক্সটের রঙ বদলায়?"},
+          "options": ["font-color", "text-style", "color", "fg-color"],
+          "correctIndex": 2,
+          "explanation": {"en": "The `color` property sets the foreground colour of text.", "hi": "`color` प्रॉपर्टी टेक्स्ट का अग्रभूमि रंग सेट करती है।", "bn": "`color` প্রপার্টি টেক্সটের ফোরগ্রাউন্ড রঙ নির্ধারণ করে।"}
+        },
+        {
+          "id": "w3",
+          "text": {"en": "Which symbol is used for single-line comments in JavaScript?", "hi": "जावास्क्रिप्ट में सिंगल-लाइन कमेंट के लिए कौन सा चिह्न उपयोग होता है?", "bn": "জাভাস্ক্রিপ্টে এক লাইনের মন্তব্যের জন্য কোন চিহ্ন ব্যবহৃত হয়?"},
+          "options": ["//", "#", "<!-- -->", "**"],
+          "correctIndex": 0,
+          "explanation": {"en": "`//` starts a single-line comment in JavaScript.", "hi": "जावास्क्रिप्ट में `//` सिंगल-लाइन कमेंट शुरू करता है।", "bn": "জাভাস্ক্রিপ্টে `//` এক লাইনের মন্তব্য শুরু করে।"}
+        },
+        {
+          "id": "w4",
+          "text": {"en": "Which HTTP status code means \"Not Found\"?", "hi": "कौन सा HTTP स्टेटस कोड \"Not Found\" दर्शाता है?", "bn": "কোন HTTP স্ট্যাটাস কোড \"Not Found\" বোঝায়?"},
+          "options": ["200", "301", "500", "404"],
+          "correctIndex": 3,
+          "explanation": {"en": "404 means the server could not find the requested resource.", "hi": "404 का अर्थ है कि सर्वर अनुरोधित संसाधन नहीं ढूँढ सका।", "bn": "404 মানে সার্ভার অনুরোধ করা রিসোর্স খুঁজে পায়নি।"}
+        },
+        {
+          "id": "w5",
+          "text": {"en": "Which HTML tag creates a hyperlink?", "hi": "कौन सा HTML टैग हाइपरलिंक बनाता है?", "bn": "কোন HTML ট্যাগ হাইপারলিংক তৈরি করে?"},
+          "options": ["<a>", "<link>", "<href>", "<url>"],
+          "correctIndex": 0,
+          "explanation": {"en": "The anchor tag `<a>` with an `href` attribute creates a hyperlink.", "hi": "`href` एट्रिब्यूट वाला एंकर टैग `<a>` हाइपरलिंक बनाता है।", "bn": "`href` অ্যাট্রিবিউটসহ অ্যাঙ্কর ট্যাগ `<a>` হাইপারলিংক তৈরি করে।"}
+        }
+      ]
+    }
+  ]
+}
